@@ -2,17 +2,44 @@
 
 | File | Contenuto |
 |---|---|
-| `brani_che_ti_piacciono.csv` | Brani salvati in "Brani che ti piacciono" su Spotify: canzone, album, artista |
+| `brani.csv` | Canzone, album, artista, playlist e presenza in "Brani che ti piacciono" |
 
 ## Ultima esportazione: 29 dicembre 2026
 
-- Brani totali dichiarati da Spotify: **348**
-- Brani esportati: **261**
-- Brani mancanti: **87**, che il connettore Spotify non mostra per restrizioni di licenza
+Il file ha **312 righe**:
+
+- 261 da "Brani che ti piacciono", su 348 totali
+- 51 presenti solo nelle playlist
+- 33 preferiti non sono in nessuna delle playlist, tra i brani visibili
+- 6 righe sono in più di una playlist
+
+I brani mancanti non sono mostrati dal connettore Spotify per restrizioni di licenza.
+
+## Playlist
+
+| Playlist | Brani totali | Esportati | Mancanti |
+|---|---|---|---|
+| #01 - Deep | 47 | 41 | 6 |
+| #02 - Elettronica | 70 | 52 | 18 |
+| #03 - Rap | 21 | 9 | 12 |
+| #04 - Indie ITA | 19 | 14 | 5 |
+| #05 - Art Rock | 28 | 15 | 13 |
+| #06 - Rock | 28 | 24 | 4 |
+| #07 - Techno | 60 | 54 | 6 |
+| #08 - Reggae / Dub | 16 | 8 | 8 |
+| #09 - Jazz | 7 | 3 | 4 |
+| #10 - Afrobeat / Funk | 9 | 8 | 1 |
+| #11 - Soul | 4 | 4 | 0 |
+| #12 - Blues/Country | 2 | 2 | 0 |
+| #13 - Indie/Alternative | 57 | 39 | 18 |
+| #14 - Art Electronic | 6 | 4 | 2 |
+| #15 - Swing | 2 | 2 | 0 |
+| #16. Classic | 3 | 2 | 1 |
+| 17. ITA History | 1 | 1 | 0 |
+| 18. Drum n Bass | 1 | 0 | 1 |
 
 ## Note
 
-- I brani sono nell'ordine in cui li restituisce Spotify.
-- Più artisti dello stesso brano sono separati da `;`.
-- Alcuni titoli compaiono due volte perché salvati da edizioni diverse.
-- Il file è stato trascritto dalle risposte del connettore: il numero di righe è verificato, non ogni singolo carattere.
+- Più artisti o più playlist sono separati da `;`.
+- L'abbinamento tra preferiti e playlist considera anche edizioni diverse con stesso titolo e stessi artisti.
+- La colonna `Playlist` è vuota se il brano non risulta in nessuna playlist. Potrebbe comunque essere tra i mancanti di una playlist.

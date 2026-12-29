@@ -2,7 +2,7 @@
 
 | File | Contenuto |
 |---|---|
-| `brani.csv` | Canzone, album, artista, playlist e presenza in "Brani che ti piacciono" |
+| `brani.csv` | Canzone, album, artista, playlist, presenza nei preferiti e BPM (dato di Spotify) |
 
 ## Ultima esportazione: 29 dicembre 2026
 

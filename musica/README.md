@@ -6,12 +6,12 @@
 
 ## Ultima esportazione: 29 dicembre 2026
 
-Il file ha **312 righe**:
+Il file ha **321 righe**:
 
 - 261 da "Brani che ti piacciono", su 348 totali
-- 51 presenti solo nelle playlist
-- 33 preferiti non sono in nessuna delle playlist, tra i brani visibili
-- 6 righe sono in più di una playlist
+- 60 presenti solo nelle playlist
+- 19 preferiti non sono in nessuna delle playlist, tra i brani visibili
+- 8 righe sono in più di una playlist
 
 I brani mancanti non sono mostrati dal connettore Spotify per restrizioni di licenza.
 
@@ -37,6 +37,7 @@ I brani mancanti non sono mostrati dal connettore Spotify per restrizioni di lic
 | #16. Classic | 3 | 2 | 1 |
 | 17. ITA History | 1 | 1 | 0 |
 | 18. Drum n Bass | 1 | 0 | 1 |
+| NUOVA | 29 | 25 | 4 |
 
 ## Note
 

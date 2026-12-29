@@ -2,7 +2,7 @@
 
 | File | Contenuto |
 |---|---|
-| `brani.csv` | Canzone, album, artista, playlist, presenza nei preferiti e BPM (dato di Spotify) |
+| `brani.csv` | Canzone, album, artista, playlist, presenza nei preferiti, BPM (dato di Spotify) e ID Spotify |
 
 ## Ultima esportazione: 29 dicembre 2026
 
@@ -44,3 +44,9 @@ I brani mancanti non sono mostrati dal connettore Spotify per restrizioni di lic
 - Più artisti o più playlist sono separati da `;`.
 - L'abbinamento tra preferiti e playlist considera anche edizioni diverse con stesso titolo e stessi artisti.
 - La colonna `Playlist` è vuota se il brano non risulta in nessuna playlist. Potrebbe comunque essere tra i mancanti di una playlist.
+
+## ID e data di aggiunta
+
+`ID Spotify` è l'URI del brano (`spotify:track:…`). Se lo stesso titolo e artista compare con URI diversi, la riga riporta il primo trovato (i preferiti vengono prima).
+
+La data di aggiunta ai preferiti o alle playlist non è nel CSV: il plugin Spotify non la restituisce.

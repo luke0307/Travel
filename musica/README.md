@@ -57,3 +57,7 @@ I dati vengono dall'export CSV di Exportify. Il file ha **426 righe**:
 ## Cluster (bozza)
 
 `Cluster` raggruppa i brani in famiglie concordate, a partire da genere e artista. `Indie ITA` e `Indie World` includono anche il pop; `Cantautorato storico ITA`, `Cantautorato storico internazionale` e `Classica & Piano` sono a sé; `Altro` raccoglie i brani di genere non identificato. È ancora una bozza.
+
+## Schema Discogs
+
+`Genere (schema Discogs)` e `Stile (schema Discogs)` seguono i due livelli Genere → Stile di Discogs. Sono assegnati per artista con una revisione manuale, non scaricati da Discogs. `Affidabilità revisione` segnala le righe da verificare. La colonna `Genere` resta quella originale delle fonti.

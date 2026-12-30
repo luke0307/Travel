@@ -56,4 +56,4 @@ I dati vengono dall'export CSV di Exportify. Il file ha **426 righe**:
 
 ## Cluster (bozza)
 
-`Cluster` raggruppa i brani in famiglie concordate, a partire da genere e artista. `Indie ITA` e `Indie World` includono anche il pop; `Cantautorato storico` è a sé. È ancora una bozza.
+`Cluster` raggruppa i brani in famiglie concordate, a partire da genere e artista. `Indie ITA` e `Indie World` includono anche il pop; `Cantautorato storico ITA`, `Cantautorato storico internazionale` e `Classica & Piano` sono a sé; `Altro` raccoglie i brani di genere non identificato. È ancora una bozza.

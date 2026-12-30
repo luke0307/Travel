@@ -54,3 +54,7 @@ I dati vengono dall'export CSV di Exportify. Il file ha **426 righe**:
 
 - Più artisti, playlist, date o generi sono separati da `;`.
 - L'abbinamento tra preferiti e playlist considera anche edizioni diverse con stesso titolo e stessi artisti. Le edizioni diverse entrambe nei preferiti restano su righe separate.
+
+## Cluster (bozza)
+
+`Cluster` raggruppa i generi in famiglie. È una prima versione, ancora da rivedere.

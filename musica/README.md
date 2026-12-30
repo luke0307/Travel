@@ -38,26 +38,12 @@ I dati vengono dall'export CSV di Exportify. Il file ha **426 righe**:
 
 ## Colonne
 
-- `Data aggiunta ai preferiti` e `Data aggiunta alle playlist`: formato AAAA-MM-GG (UTC).
-- `BPM`: campo `Tempo` di Exportify, arrotondato. È una stima automatica e può risultare doppio o metà del tempo percepito.
-- `Genere` e `Fonte genere`:
-  - Spotify (artista): 335
-  - Deezer (album): 61
-  - iTunes (brano): 23
-  - nessun genere trovato: 6
-  - MusicBrainz (artista): 1
-  - "Spotify (artista)" e "MusicBrainz (artista)" descrivono l'artista; "Deezer (album)" l'album; "iTunes (brano)" il brano.
-- `ID Spotify`: URI del brano.
+In ordine: `ID Spotify`, `Titolo`, `Artista`, `Album`, `BPM`, `Genere`, `Fonte genere`, `Brani preferiti (data aggiunta)`, `Playlist (data aggiunta)`, `Cluster`.
 
-## Note
-
-- Più artisti, playlist, date o generi sono separati da `;`.
-- L'abbinamento tra preferiti e playlist considera anche edizioni diverse con stesso titolo e stessi artisti. Le edizioni diverse entrambe nei preferiti restano su righe separate.
+- Date in formato AAAA-MM-GG (UTC). Tutti i brani sono nei preferiti.
+- `BPM` è il campo `Tempo` di Exportify, arrotondato: può risultare doppio o metà del tempo percepito.
+- Più artisti, playlist o generi sono separati da `;`.
 
 ## Cluster
 
-`Cluster` segue le playlist personali. I brani senza playlist (o solo in NUOVA) sono assegnati per genere e artista, e Bob Dylan ha un cluster a sé. Se un brano è in più playlist vale la prima. I brani indie della playlist Elettronica sono spostati in Indie / Alternative. `Origine cluster` dice quale regola è stata usata.
-
-## Schema Discogs
-
-`Genere (schema Discogs)` e `Stile (schema Discogs)` seguono i due livelli Genere → Stile di Discogs. Sono assegnati per artista con una revisione manuale, non scaricati da Discogs. `Affidabilità revisione` segnala le righe da verificare. La colonna `Genere` resta quella originale delle fonti.
+Sono le 18 playlist personali (da #01 a 18). Se un brano è in più playlist vale la prima. I brani senza playlist, o solo in NUOVA, sono assegnati al cluster più vicino per genere e artista.

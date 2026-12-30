@@ -54,9 +54,9 @@ I dati vengono dall'export CSV di Exportify. Il file ha **426 righe**:
 - Più artisti, playlist, date o generi sono separati da `;`.
 - L'abbinamento tra preferiti e playlist considera anche edizioni diverse con stesso titolo e stessi artisti. Le edizioni diverse entrambe nei preferiti restano su righe separate.
 
-## Cluster (bozza)
+## Cluster
 
-`Cluster` raggruppa i brani in famiglie concordate, a partire da genere e artista. `Indie ITA` e `Indie World` includono anche il pop; `Cantautorato storico ITA`, `Cantautorato storico internazionale` e `Classica & Piano` sono a sé; `Altro` raccoglie i brani di genere non identificato. È ancora una bozza.
+`Cluster` segue le playlist personali. I brani senza playlist (o solo in NUOVA) sono assegnati per genere e artista, e Bob Dylan ha un cluster a sé. Se un brano è in più playlist vale la prima. `Origine cluster` dice quale regola è stata usata.
 
 ## Schema Discogs
 

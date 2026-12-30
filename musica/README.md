@@ -46,4 +46,4 @@ In ordine: `ID Spotify`, `Titolo`, `Artista`, `Album`, `BPM`, `Genere`, `Fonte g
 
 ## Cluster
 
-Sono le 18 playlist personali (da #01 a 18). Se un brano è in più playlist vale la prima. I brani senza playlist, o solo in NUOVA, sono assegnati al cluster più vicino per genere e artista.
+Sono le 18 playlist personali (da #01 a 18). Se un brano è in più playlist sono riportate tutte, separate da `;`. I brani senza playlist, o solo in NUOVA, sono assegnati al cluster più vicino per genere e artista.

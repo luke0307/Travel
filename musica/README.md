@@ -8,8 +8,7 @@
 
 I dati vengono dall'export CSV di Exportify. Il file ha **426 righe**:
 
-- 348 da "Brani che ti piacciono" (tutti)
-- 78 presenti solo nelle playlist
+- 426 in "Brani che ti piacciono" (tutti): 348 dall'export, più 78 che erano solo nelle playlist, aggiunti ai preferiti il 30 dicembre 2026
 - 23 preferiti non sono in nessuna delle playlist elencate
 - 6 righe sono in più di una playlist
 

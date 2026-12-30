@@ -56,7 +56,7 @@ I dati vengono dall'export CSV di Exportify. Il file ha **426 righe**:
 
 ## Cluster
 
-`Cluster` segue le playlist personali. I brani senza playlist (o solo in NUOVA) sono assegnati per genere e artista, e Bob Dylan ha un cluster a sé. Se un brano è in più playlist vale la prima. `Origine cluster` dice quale regola è stata usata.
+`Cluster` segue le playlist personali. I brani senza playlist (o solo in NUOVA) sono assegnati per genere e artista, e Bob Dylan ha un cluster a sé. Se un brano è in più playlist vale la prima. I brani indie della playlist Elettronica sono spostati in Indie / Alternative. `Origine cluster` dice quale regola è stata usata.
 
 ## Schema Discogs
 
